@@ -35,21 +35,24 @@ function Projects(){
                 <a href="#" className="card-link">View project</a>
             </div>
         </article>
-
-        <article className="card t3">
-            <div className="card-thumb">
-                <div className="ph">Sunrise</div>
-                <img src="/images/hotel.jpg" alt="Sunrise Hotel website screenshot" loading="lazy" onerror="this.remove()"/>
-            </div>
-            <div className="card-body">
-                <span className="card-tag">Frontend Development</span>
-                <h3>Sunrise Hotel Website</h3>
-                <p>A responsive hotel site where guests explore rooms and book, plus an admin dashboard for bookings.</p>
-                <div className="card-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span></div>
-                <a href="https://sunrisehotels.netlify.app" className="card-link">View project</a>
-            </div>
-        </article>
-
+<article className="card t3">
+    <div className="card-thumb">
+        <div className="ph">SkinNova</div>
+        <img src="/images/skin.jpg" alt="SkinNova Skincare E-commerce website screenshot" loading="lazy" onerror="this.remove()"/>
+    </div>
+    <div className="card-body">
+        <span className="card-tag">Frontend Development</span>
+        <h3>SkinNova Skincare E-commerce</h3>
+        <p>A multi-brand skincare store featuring dynamic product filtering, working pagination, and a fully responsive, modern UI.</p>
+        <div className="card-stack">
+            <span>Next.js</span>
+            <span>React</span>
+            <span>Tailwind CSS</span>
+            
+        </div>
+        <a href="https://skincare-store-coral.vercel.app/" target="_blank" rel="noopener noreferrer" className="card-link">View project</a>
+    </div>
+</article>
         <article className="card t4">
             <div className="card-thumb">
                 <div className="ph">Heran</div>
