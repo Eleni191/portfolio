@@ -58,7 +58,7 @@ function About() {
                         </div>
 
                         <div className="fact">
-                            <span className="fact-label">Technologies</span>
+                            <span className="fact-label">Core Stack</span>
                             <span className="fact-value">Next.js & Laravel</span>
                         </div>
 
