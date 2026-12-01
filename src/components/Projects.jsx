@@ -18,7 +18,7 @@ function Projects(){
                 <h3>Restaurant Ordering System</h3>
                 <p>A JavaFX desktop app with customer ordering, waiter approval, and manager oversight.</p>
                 <div className="card-stack"><span>Java</span><span>JavaFX</span><span>MySQL</span><span>OOP</span></div>
-                <a href="https://github.com/Eleni191/ordering_system" className="card-link">View project</a>
+                <a href="https://github/ELENI/ordering_system" className="card-link">View project</a>
             </div>
         </article>
 
